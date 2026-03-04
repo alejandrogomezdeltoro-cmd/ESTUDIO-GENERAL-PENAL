@@ -1,0 +1,162 @@
+.pageHeader {
+  padding: 10rem 0 5rem;
+  background:
+    radial-gradient(ellipse 50% 70% at 70% 50%, rgba(201,168,76,0.05) 0%, transparent 70%),
+    #0A0A0A;
+  border-bottom: 1px solid rgba(201,168,76,0.1);
+}
+
+.pageTitle {
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 300;
+  color: #F5F0E8;
+  margin: 0.5rem 0 1.2rem;
+  max-width: 600px;
+}
+
+.pageSubtitle {
+  font-size: 0.95rem;
+  color: #9A9A9A;
+  max-width: 540px;
+  line-height: 1.8;
+}
+
+/* ─── Services ─── */
+.servicesList {
+  padding: 6rem 0 4rem;
+}
+
+.serviceRow {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 2.5rem;
+  padding: 3rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.serviceRow:last-child { border-bottom: none; }
+
+.serviceNum {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 300;
+  color: rgba(201,168,76,0.2);
+  line-height: 1;
+  padding-top: 0.3rem;
+}
+
+.serviceMain {}
+
+.serviceTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #F5F0E8;
+  margin-bottom: 0.8rem;
+}
+
+.serviceDesc {
+  font-size: 0.9rem;
+  color: #9A9A9A;
+  line-height: 1.8;
+  max-width: 700px;
+  margin-bottom: 1.4rem;
+}
+
+.serviceItems {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.5rem 2rem;
+}
+
+.serviceItems li {
+  font-size: 0.8rem;
+  color: #5A5A5A;
+  padding-left: 1.2rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.serviceItems li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: #C9A84C;
+  font-size: 0.7rem;
+}
+
+/* ─── CTA ─── */
+.cta {
+  padding: 7rem 0;
+  background: #0d0d0d;
+  border-top: 1px solid rgba(201,168,76,0.1);
+  text-align: center;
+}
+
+.ctaTitle {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  color: #F5F0E8;
+  margin: 1rem 0 1.2rem;
+}
+
+.ctaText {
+  font-size: 0.92rem;
+  color: #5A5A5A;
+  margin-bottom: 2.5rem;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  display: inline-block;
+  background: #C9A84C;
+  color: #0A0A0A;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 1rem 2rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btnPrimary:hover {
+  background: #E8C97A;
+  transform: translateY(-2px);
+}
+
+.btnOutline {
+  display: inline-block;
+  color: #C9A84C;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 1rem 2rem;
+  border: 1px solid rgba(201,168,76,0.4);
+  transition: border-color 0.3s ease, transform 0.2s ease;
+}
+
+.btnOutline:hover {
+  border-color: #C9A84C;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .serviceRow {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  .serviceNum { font-size: 1.8rem; }
+  .serviceItems { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,265 @@
+.pageHeader {
+  padding: 10rem 0 5rem;
+  background: #0A0A0A;
+  border-bottom: 1px solid rgba(201,168,76,0.1);
+}
+
+.pageTitle {
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 300;
+  color: #F5F0E8;
+  margin: 0.5rem 0 1rem;
+}
+
+.pageSubtitle {
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  color: #5A5A5A;
+}
+
+/* ─── Contact Section ─── */
+.contactSection {
+  padding: 7rem 0 8rem;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+/* ─── Info ─── */
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.infoBlock {}
+
+.infoLabel {
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #C9A84C;
+  margin-bottom: 0.5rem;
+}
+
+.infoValue {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  color: #F5F0E8;
+  display: block;
+  transition: color 0.3s ease;
+}
+
+.infoValue:hover {
+  color: #C9A84C;
+}
+
+.infoValueStatic {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  color: #F5F0E8;
+}
+
+.infoNote {
+  font-size: 0.78rem;
+  color: #5A5A5A;
+  margin-top: 0.25rem;
+}
+
+/* ─── Urgente ─── */
+.urgente {
+  padding: 2rem;
+  border: 1px solid rgba(201,168,76,0.2);
+  background: rgba(201,168,76,0.02);
+  margin-top: 1rem;
+}
+
+.urgenteTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #C9A84C;
+  margin-bottom: 0.6rem;
+}
+
+.urgenteText {
+  font-size: 0.82rem;
+  color: #5A5A5A;
+  line-height: 1.75;
+  margin-bottom: 1.2rem;
+}
+
+.urgenteCta {
+  display: inline-block;
+  background: #C9A84C;
+  color: #0A0A0A;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.5rem;
+  transition: background 0.3s ease;
+}
+
+.urgenteCta:hover {
+  background: #E8C97A;
+}
+
+/* ─── Form ─── */
+.formWrap {
+  background: #111111;
+  border: 1px solid rgba(255,255,255,0.05);
+  padding: 3rem;
+}
+
+.formTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #F5F0E8;
+  margin-bottom: 0.3rem;
+}
+
+.formSubtitle {
+  font-size: 0.8rem;
+  color: #5A5A5A;
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formLabel {
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #5A5A5A;
+}
+
+.formInput {
+  background: #0A0A0A;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #F5F0E8;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 300;
+  padding: 0.85rem 1rem;
+  width: 100%;
+  transition: border-color 0.3s ease;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.formInput:focus {
+  border-color: rgba(201,168,76,0.5);
+}
+
+.formInput option {
+  background: #111111;
+}
+
+.formTextarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.formSubmit {
+  background: #C9A84C;
+  color: #0A0A0A;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  border: none;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.formSubmit:hover {
+  background: #E8C97A;
+  transform: translateY(-1px);
+}
+
+.formDisclaimer {
+  font-size: 0.72rem;
+  color: #3A3A3A;
+  text-align: center;
+  font-style: italic;
+}
+
+/* ─── Sent ─── */
+.sentMsg {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.sentTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  color: #C9A84C;
+  margin-bottom: 1rem;
+}
+
+.sentText {
+  font-size: 0.9rem;
+  color: #5A5A5A;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.btnReset {
+  display: inline-block;
+  color: #C9A84C;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.8rem 1.8rem;
+  border: 1px solid rgba(201,168,76,0.4);
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  background: none;
+}
+
+.btnReset:hover {
+  border-color: #C9A84C;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .formWrap { padding: 2rem 1.5rem; }
+  .formRow { grid-template-columns: 1fr; }
+}

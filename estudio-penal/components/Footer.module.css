@@ -1,0 +1,111 @@
+.footer {
+  background: #080808;
+  border-top: 1px solid rgba(201, 168, 76, 0.15);
+  padding-top: 5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  gap: 3rem;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.brand {}
+
+.name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #C9A84C;
+  letter-spacing: 0.04em;
+}
+
+.sub {
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #5A5A5A;
+  margin-bottom: 1.2rem;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  color: #5A5A5A;
+  line-height: 1.7;
+}
+
+.col {}
+
+.colTitle {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #C9A84C;
+  margin-bottom: 1.2rem;
+}
+
+.col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footerLink {
+  font-size: 0.82rem;
+  color: #5A5A5A;
+  transition: color 0.3s ease;
+}
+
+.footerLink:hover {
+  color: #C9A84C;
+}
+
+.footerItem {
+  font-size: 0.82rem;
+  color: #5A5A5A;
+}
+
+.bottom {
+  padding: 1.5rem 0;
+}
+
+.bottom .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.bottom span {
+  font-size: 0.72rem;
+  color: #3A3A3A;
+}
+
+.disclaimer {
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  .brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 540px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .bottom .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

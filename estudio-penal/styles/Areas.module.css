@@ -1,0 +1,141 @@
+.pageHeader {
+  padding: 10rem 0 5rem;
+  background:
+    radial-gradient(ellipse 50% 70% at 80% 50%, rgba(201,168,76,0.05) 0%, transparent 70%),
+    #0A0A0A;
+  border-bottom: 1px solid rgba(201,168,76,0.1);
+}
+
+.pageTitle {
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 300;
+  color: #F5F0E8;
+  margin: 0.5rem 0 1.2rem;
+}
+
+.pageSubtitle {
+  font-size: 0.95rem;
+  color: #9A9A9A;
+  max-width: 560px;
+  line-height: 1.8;
+}
+
+.areasSection {
+  padding: 6rem 0;
+}
+
+.category {
+  margin-bottom: 5rem;
+}
+
+.catHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(201,168,76,0.15);
+}
+
+.catIcon {
+  font-size: 1.5rem;
+  opacity: 0.7;
+}
+
+.catTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #F5F0E8;
+}
+
+.catGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1px;
+  background: rgba(255,255,255,0.04);
+}
+
+.areaCard {
+  background: #0A0A0A;
+  padding: 2rem 1.8rem;
+  transition: background 0.3s ease;
+  position: relative;
+}
+
+.areaCard::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  background: rgba(201,168,76,0.08);
+  transition: width 0.4s ease;
+}
+
+.areaCard:hover {
+  background: #0f0f0f;
+}
+
+.areaCard:hover::after {
+  width: 100%;
+}
+
+.areaTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #C9A84C;
+  margin-bottom: 0.6rem;
+  position: relative;
+  z-index: 1;
+}
+
+.areaDesc {
+  font-size: 0.82rem;
+  color: #5A5A5A;
+  line-height: 1.75;
+  position: relative;
+  z-index: 1;
+}
+
+/* ─── Jurisdiction ─── */
+.jurisdiccion {
+  padding: 6rem 0;
+  background: #0d0d0d;
+  border-top: 1px solid rgba(201,168,76,0.1);
+}
+
+.jurisGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  background: rgba(201,168,76,0.1);
+}
+
+.jurisCard {
+  background: #0d0d0d;
+  padding: 4rem 3rem;
+}
+
+.jurisTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: #F5F0E8;
+  margin: 0.5rem 0 1.2rem;
+}
+
+.jurisText {
+  font-size: 0.88rem;
+  color: #5A5A5A;
+  line-height: 1.85;
+  max-width: 420px;
+}
+
+@media (max-width: 768px) {
+  .jurisGrid { grid-template-columns: 1fr; }
+  .catGrid { grid-template-columns: 1fr; }
+  .jurisCard { padding: 3rem 1.5rem; }
+}
